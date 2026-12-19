@@ -58,23 +58,23 @@
 <rect x="2" y="160" width="416" height="2" fill="#7c3aed"/>
 <rect x="14" y="14" width="92" height="20" rx="4" fill="#120c22" stroke="#a78bfa"/>
 <text x="60" y="28" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#c4b5fd">PROJECT / 02</text>
-<rect x="125.0" y="42.0" width="150" height="100" fill="#120c22" stroke="#c4b5fd" stroke-width="4"/>
-<rect x="125.0" y="42.0" width="150" height="14" fill="#c4b5fd"/>
-<rect x="131.0" y="46.0" width="6" height="6" fill="#f87171"/>
-<rect x="143.0" y="46.0" width="6" height="6" fill="#fbbf24"/>
-<rect x="155.0" y="46.0" width="6" height="6" fill="#34d399"/>
-<rect x="137.0" y="68.0" width="70" height="6" fill="#a78bfa"/>
-<rect x="137.0" y="84.0" width="100" height="6" fill="#8b6fe0"/>
-<rect x="137.0" y="100.0" width="55" height="6" fill="#a78bfa"/>
-<rect x="137.0" y="116.0" width="85" height="6" fill="#8b6fe0"/>
-<circle cx="265.0" cy="132.0" r="20" fill="#1f1438" stroke="#ede9fe" stroke-width="5"/>
-<rect x="279.0" y="146.0" width="8" height="22" fill="#ede9fe" transform="rotate(-45 283.0 157.0)"/>
-<text x="20" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ede9fe">Project Name Two</text>
-<text x="20" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#a78bfa" letter-spacing="1">WEB · VULNERABILITY LAB</text>
-<text x="20" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a99cc9">One-line description of what this project does.</text>
-<rect x="20" y="248" width="40.5" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="40.25" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">WEB</text>
-<rect x="68.5" y="248" width="55.5" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="96.25" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">OWASP</text>
-<rect x="132.0" y="248" width="48.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="156.0" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">BURP</text>
+<rect x="125.0" y="34.0" width="150" height="100" fill="#120c22" stroke="#c4b5fd" stroke-width="4"/>
+<rect x="125.0" y="34.0" width="150" height="14" fill="#c4b5fd"/>
+<rect x="131.0" y="38.0" width="6" height="6" fill="#f87171"/>
+<rect x="143.0" y="38.0" width="6" height="6" fill="#fbbf24"/>
+<rect x="155.0" y="38.0" width="6" height="6" fill="#34d399"/>
+<rect x="137.0" y="60.0" width="70" height="6" fill="#a78bfa"/>
+<rect x="137.0" y="76.0" width="100" height="6" fill="#8b6fe0"/>
+<rect x="137.0" y="92.0" width="55" height="6" fill="#a78bfa"/>
+<rect x="137.0" y="108.0" width="85" height="6" fill="#8b6fe0"/>
+<circle cx="265.0" cy="124.0" r="20" fill="#1f1438" stroke="#ede9fe" stroke-width="5"/>
+<rect x="279.0" y="138.0" width="8" height="22" fill="#ede9fe" transform="rotate(-45 283.0 149.0)"/>
+<text x="20" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ede9fe">SSH Log Analyzer</text>
+<text x="20" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#a78bfa" letter-spacing="1">PYTHON · BLUE TEAM</text>
+<text x="20" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a99cc9">Detects SSH brute-force attacks in Linux auth.log.</text>
+<rect x="20" y="248" width="63.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="51.5" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">PYTHON</text>
+<rect x="91.0" y="248" width="48.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="115.0" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">LOGS</text>
+<rect x="147.0" y="248" width="85.5" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="189.75" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">DETECTION</text>
 <rect x="20" y="284" width="130" height="28" rx="6" fill="#8b5cf6"/><text x="85" y="302" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff">View repository ↗</text>
 <rect x="344" y="286" width="24" height="24" rx="6" fill="none" stroke="#a99cc9"/><text x="356" y="302" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#ede9fe">&lt;/&gt;</text><rect x="376" y="286" width="24" height="24" rx="6" fill="none" stroke="#a99cc9"/><text x="388" y="303" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ede9fe">↗</text>
 </svg>

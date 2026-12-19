@@ -50,28 +50,30 @@ Right now I'm working through the **OWASP Top 10**, network pentesting basics, a
 ## 📂 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Chaitanyashinde194/PROJECT_REPO_1"><img src="./assets/project-1.svg" width="48%" alt="Project 1"/></a>
+  <a href="https://github.com/Chaitanyashinde194/security-toolkit"><img src="./assets/project-1.svg" width="48%" alt="Security Toolkit"/></a>
   &nbsp;
-  <a href="https://github.com/Chaitanyashinde194/PROJECT_REPO_2"><img src="./assets/project-2.svg" width="48%" alt="Project 2"/></a>
+  <a href="https://github.com/Chaitanyashinde194/ssh-log-analyzer"><img src="./assets/project-2.svg" width="48%" alt="SSH Log Analyzer"/></a>
 </p>
 
 <details>
-<summary><b>✦ Project Name One — Features & technical highlights</b></summary>
+<summary><b>✦ Security Toolkit — Features & technical highlights</b></summary>
 <br/>
 
-- Feature one
-- Feature two
-- What you learned building it
+- **Port scanner:** multithreaded TCP connect scan with `ThreadPoolExecutor`, service names and banner grabbing
+- **Hash identifier:** regex signatures for MD5, SHA family, NTLM, bcrypt and Linux crypt formats, with hashcat mode hints
+- **Password checker:** entropy estimate plus detection of common passwords, keyboard runs, repeats and years
+- Pure standard library, covered by unit tests
 
 </details>
 
 <details>
-<summary><b>✦ Project Name Two — Features & technical highlights</b></summary>
+<summary><b>✦ SSH Log Analyzer — Features & technical highlights</b></summary>
 <br/>
 
-- Feature one
-- Feature two
-- What you learned building it
+- Parses sshd `Failed` / `Accepted` / `invalid user` events from `auth.log`
+- Sliding-window brute-force detection with configurable threshold and window
+- Raises **CRITICAL** when an attacking IP later logs in successfully
+- JSON report output, a synthetic sample log and unit tests
 
 </details>
 

@@ -180,12 +180,12 @@
 <rect x="201.0" y="125.0" width="6" height="6" fill="#8b6fe0"/>
 <rect x="207.0" y="125.0" width="6" height="6" fill="#8b6fe0"/>
 <rect x="213.0" y="125.0" width="6" height="6" fill="#8b6fe0"/>
-<text x="20" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ede9fe">Project Name One</text>
-<text x="20" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#a78bfa" letter-spacing="1">PYTHON · SECURITY TOOL</text>
-<text x="20" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a99cc9">One-line description of what this project does.</text>
+<text x="20" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#ede9fe">Security Toolkit</text>
+<text x="20" y="210" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#a78bfa" letter-spacing="1">PYTHON · CLI TOOLS</text>
+<text x="20" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a99cc9">Port scanner, hash identifier and password checker.</text>
 <rect x="20" y="248" width="63.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="51.5" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">PYTHON</text>
 <rect x="91.0" y="248" width="93.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="137.5" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">NETWORKING</text>
-<rect x="192.0" y="248" width="40.5" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="212.25" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">CLI</text>
+<rect x="192.0" y="248" width="63.0" height="20" rx="10" fill="none" stroke="#a99cc9"/><text x="223.5" y="262" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#ede9fe">CRYPTO</text>
 <rect x="20" y="284" width="130" height="28" rx="6" fill="#8b5cf6"/><text x="85" y="302" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#fff">View repository ↗</text>
 <rect x="344" y="286" width="24" height="24" rx="6" fill="none" stroke="#a99cc9"/><text x="356" y="302" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#ede9fe">&lt;/&gt;</text><rect x="376" y="286" width="24" height="24" rx="6" fill="none" stroke="#a99cc9"/><text x="388" y="303" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ede9fe">↗</text>
 </svg>
